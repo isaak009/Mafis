@@ -1,0 +1,22 @@
+export let baseDatos = [
+    { id: 1, nombreActivo: "Aire Acondicionado", ubicacion: "Recepción", estado: "Activo" },
+    { id: 2, nombreActivo: "Televisor LG 55\"", ubicacion: "Sala de Juntas", estado: "Activo" },
+    { id: 3, nombreActivo: "Computador HP All-in-One", ubicacion: "Oficina 1", estado: "Activo" },
+    { id: 4, nombreActivo: "Impresora Epson L3250", ubicacion: "Oficina 2", estado: "Activo" },
+    { id: 5, nombreActivo: "Router Cisco", ubicacion: "Cuarto de Servidores", estado: "Activo" },
+    { id: 6, nombreActivo: "Portátil Lenovo ThinkPad", ubicacion: "Oficina 3", estado: "Prestado" },
+    { id: 7, nombreActivo: "Celular Samsung A54", ubicacion: "Inventario", estado: "En reparación" },
+    { id: 8, nombreActivo: "Tablet iPad 9na Gen", ubicacion: "Gerencia", estado: "Activo" },
+    { id: 9, nombreActivo: "Monitor Dell 24\"", ubicacion: "Oficina 2", estado: "Activo" },
+    { id: 10, nombreActivo: "Teclado Logitech K120", ubicacion: "Oficina 4", estado: "Activo" },
+    { id: 11, nombreActivo: "Mouse Genius", ubicacion: "Oficina 4", estado: "Activo" },
+    { id: 12, nombreActivo: "Switch TP-Link 24 Puertos", ubicacion: "Cuarto de Servidores", estado: "Activo" },
+    { id: 13, nombreActivo: "Cámara de Seguridad Dahua", ubicacion: "Patio", estado: "Activo" },
+    { id: 14, nombreActivo: "Proyector Epson X41", ubicacion: "Sala de Capacitación", estado: "Activo" },
+    { id: 15, nombreActivo: "UPS APC 1200VA", ubicacion: "Cuarto de Servidores", estado: "Activo" },
+    { id: 16, nombreActivo: "Disco Duro Externo 1TB", ubicacion: "Oficina 1", estado: "Prestado" },
+    { id: 17, nombreActivo: "Silla Ergonómica", ubicacion: "Oficina 3", estado: "Activo" },
+    { id: 18, nombreActivo: "Ventilador Industrial", ubicacion: "Bodega", estado: "Activo" },
+    { id: 19, nombreActivo: "Celular iPhone 12", ubicacion: "Gerencia", estado: "Activo" },
+    { id: 20, nombreActivo: "Laptop Dell Latitude", ubicacion: "Oficina 5", estado: "En reparación" }
+];
